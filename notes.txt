@@ -1,0 +1,1 @@
+Homework 1 for CIS 483: practicing the terminal, Git, and GitHub.
